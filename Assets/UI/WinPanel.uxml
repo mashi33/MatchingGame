@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/WinPanelStyle.uss"/>
+    
+    <ui:VisualElement name="WinPanel" class="win-container">
+        <ui:VisualElement class="win-box">
+            <ui:Label text="Congratulations!" name="WinTitle" class="win-title"/>
+            
+            <ui:Label text="" name="TopScoresLabel"/>
+            
+            <ui:Button text="Next Level" name="NextLevelButton" class="win-button"/>
+            <ui:Button text="Restart" name="RestartButton" class="win-button"/>
+            <ui:Button text="Start Again" name="StartAgainButton" class="win-button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

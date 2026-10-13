@@ -1,0 +1,137 @@
+/* ========== FULL SCREEN ========== */
+.win-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(55, 30, 75, 0.55);
+    background-image: url("project://database/Assets/Images/TOyNN.jpg");
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ========== MAIN BOX ========== */
+.win-box {
+    background-color: rgb(255, 242, 250);
+    border-radius: 20px;
+    padding: 22px 20px;
+    align-items: center;
+    width: 320px;
+    border-width: 3px;
+    border-color: rgb(170, 90, 220);
+}
+
+/* ========== WIN PANEL TITLE ========== */
+.win-title {
+    font-size: 20px;
+    color: rgb(110, 40, 150);
+    -unity-font-style: bold;
+    margin-bottom: 12px;
+    -unity-text-align: middle-center;
+    background-color: rgb(225, 175, 255);
+    padding: 6px 16px;
+    border-radius: 12px;
+    border-width: 2px;
+    border-color: rgb(170, 90, 220);
+    white-space: normal;
+}
+
+/* ========== TOP 5 ========== */
+#TopScoresLabel {
+    font-size: 14px;
+    color: rgb(90, 40, 130);
+    -unity-text-align: middle-center;
+    margin-bottom: 12px;
+    white-space: normal;
+    background-color: rgb(245, 225, 255);
+    padding: 8px 10px;
+    border-radius: 12px;
+    border-width: 2px;
+    border-color: rgb(190, 130, 230);
+    width: 270px;
+}
+
+/* ========== BUTTONS ========== */
+.win-button {
+    width: 220px;
+    height: 40px;
+    margin-top: 8px;
+    margin-bottom: 4px;
+    background-color: rgb(170, 80, 220);
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    -unity-font-style: bold;
+    border-width: 0;
+}
+
+.win-button:hover {
+    background-color: rgb(190, 110, 240);
+}
+
+.win-button:active {
+    background-color: rgb(140, 60, 190);
+}
+
+/* ========== LOGIN TITLE ========== */
+.login-title {
+    font-size: 26px;
+    color: rgb(120, 40, 160);
+    -unity-font-style: bold;
+    margin-bottom: 20px;
+    -unity-text-align: middle-center;
+    background-color: rgba(0,0,0,0);
+    padding: 0;
+    border-width: 0;
+}
+
+/* ========== Username + Input in same line ========== */
+.input-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    width: 100%;
+}
+
+.username-label {
+    font-size: 15px;
+    color: rgb(110, 40, 150);
+    margin-right: 12px;
+    width: 85px;
+    -unity-text-align: middle-right;
+}
+
+/* ========== Input Box ========== */
+.login-field {
+    width: 170px;
+    height: 36px;
+    font-size: 15px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(60, 30, 100);
+    border-radius: 10px;
+    border-width: 2px;
+    border-color: rgb(170, 100, 220);
+    padding-left: 10px;
+    margin-bottom: 0;
+}
+
+.login-field:hover {
+    border-color: rgb(190, 120, 240);
+}
+
+.login-field:focus {
+    border-color: rgb(140, 60, 200);
+    background-color: rgb(255, 250, 255);
+}
+
+/* ========== Error ========== */
+#ErrorLabel {
+    color: rgb(210, 50, 90);
+    font-size: 13px;
+    margin-bottom: 8px;
+    -unity-text-align: middle-center;
+}

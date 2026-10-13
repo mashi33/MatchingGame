@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/WinPanelStyle.uss" />
+
+    <ui:VisualElement name="LoginPanel" class="win-container">
+        <ui:VisualElement class="win-box">
+            
+            <ui:Label text="LOGIN" name="LoginTitle" class="login-title" />
+            
+            <ui:VisualElement class="input-row">
+                <ui:Label text="Username" class="username-label" />
+                <ui:TextField name="UsernameField" label="" class="login-field" />
+            </ui:VisualElement>
+            
+            <ui:Label text="" name="ErrorLabel" />
+            
+            <ui:Button text="Start Game" name="LoginButton" class="win-button" />
+            
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
